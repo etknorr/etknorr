@@ -32,3 +32,9 @@ Mechanical engineer by degree, platform engineer by path. I spent four years bui
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=etknorr&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
 </p>
+
+### Now playing
+
+<p align="center">
+  <img src="https://novatorem-two-gamma.vercel.app/api/spotify" alt="Spotify now playing" />
+</p>
