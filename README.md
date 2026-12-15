@@ -30,7 +30,9 @@ Mechanical engineer by degree, platform engineer by path. I spent four years bui
 ### Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=etknorr&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=etknorr&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&hide_rank=false&ring_color=1f6feb" alt="GitHub stats" />
+  <br><br>
+  <img src="https://ghchart.rshah.org/1f6feb/etknorr" alt="GitHub contribution chart" width="100%" />
 </p>
 
 ### Now playing
