@@ -1,14 +1,10 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=120&section=header" alt="" />
+<p align="center">
+  <img src="assets/hero.svg" alt="Eric Knorr, Senior Platform Engineer at Strava" width="100%" />
+</p>
 
-  <h1>Hey, I'm Eric</h1>
-
-  <p><strong>Senior Platform Engineer at <a href="https://github.com/strava">Strava</a></strong><br>Kubernetes · GitOps · AWS · Denver, CO</p>
-
-  <a href="https://www.linkedin.com/in/etknorr"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;<a href="https://strava.com/athletes/29699424"><img src="assets/btn-strava.svg" alt="Strava" height="40" /></a>&nbsp;<a href="https://knorrlabs.dev"><img src="assets/btn-knorrlabs.svg" alt="knorrlabs.dev" height="40" /></a>
-</div>
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/etknorr"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;<a href="https://strava.com/athletes/29699424"><img src="assets/btn-strava.svg" alt="Strava" height="34" /></a>&nbsp;<a href="https://knorrlabs.dev"><img src="assets/btn-knorrlabs.svg" alt="knorrlabs.dev" height="34" /></a>
+</p>
 
 ### About
 
@@ -16,7 +12,7 @@ Mechanical engineer by degree, platform engineer by path. I spent four years bui
 
 - Build and operate the platform that serves Strava's athletes at scale
 - Design multi-cluster <kbd>AWS</kbd> architecture with GitOps promotion pipelines on <kbd>Argo CD</kbd>, <kbd>Kargo</kbd> and <kbd>Helm</kbd>
-- Wrote **Stoker**, a <kbd>Go</kbd> Kubernetes operator for declarative stateful configuration management
+- Wrote [**Stoker**](https://github.com/knorrlabs/stoker-operator), a <kbd>Go</kbd> Kubernetes operator for declarative stateful configuration management
 - Run observability across the stack with <kbd>Grafana</kbd>, <kbd>Prometheus</kbd> and <kbd>OpenTelemetry</kbd>
 - Away from the terminal, I'm usually on a rock face somewhere
 
