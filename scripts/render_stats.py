@@ -12,8 +12,8 @@ BG = "#0d1117"
 BORDER = "#30363d"
 TEXT = "#e6edf3"
 MUTED = "#8b949e"
-ACCENT = "#39d353"
-LEVELS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+ACCENT = "#7d8590"
+LEVELS = ["#161b22", "#2d333b", "#444c56", "#768390", "#cdd9e5"]
 FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 
 

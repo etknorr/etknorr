@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
 <defs>
-<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#30363d"/></pattern>
-<radialGradient id="glow" cx="0.78" cy="0.2" r="0.6"><stop offset="0" stop-color="#2ea043" stop-opacity="0.28"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></radialGradient>
-<radialGradient id="glow2" cx="0.1" cy="1" r="0.5"><stop offset="0" stop-color="#1f6feb" stop-opacity="0.12"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></radialGradient>
-<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#f0f6fc"/><stop offset="1" stop-color="#7ee787"/></linearGradient>
-<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#30363d"/><stop offset="0.5" stop-color="#3fb950" stop-opacity="0.6"/><stop offset="1" stop-color="#30363d"/></linearGradient>
-<clipPath id="c"><rect width="900" height="220" rx="14"/></clipPath>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#21262d"/></pattern>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0.6"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="900" height="200" rx="12"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
-<rect width="900" height="220" fill="#0d1117"/>
-<rect width="900" height="220" fill="url(#dots)" opacity="0.6"/>
-<rect width="900" height="220" fill="url(#glow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="8s" repeatCount="indefinite"/></rect>
-<rect width="900" height="220" fill="url(#glow2)"/>
-<text x="48" y="92" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="url(#name)" letter-spacing="-0.5">Eric Knorr</text>
-<text x="50" y="128" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">Senior Platform Engineer at <tspan fill="#fc5200" font-weight="600">Strava</tspan></text>
-<text x="50" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" fill="#8b949e">kubernetes  ·  gitops  ·  aws  ·  denver, co</text>
-<rect x="50" y="178" width="56" height="3" rx="1.5" fill="#3fb950"/>
+<rect width="900" height="200" fill="#0d1117"/>
+<rect width="900" height="200" fill="url(#dots)"/>
+<rect width="900" height="200" fill="url(#fade)"/>
+<text x="56" y="96" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="600" fill="#f0f6fc" letter-spacing="-0.8">Eric Knorr</text>
+<text x="58" y="130" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#c9d1d9">Senior Platform Engineer at Strava</text>
+<text x="58" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#7d8590" letter-spacing="0.2">Kubernetes · GitOps · AWS · Denver, CO</text>
 </g>
-<rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="url(#edge)"/>
+<rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="none" stroke="#30363d"/>
 </svg>

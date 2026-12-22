@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle}.v{fill:#e6edf3;font-size:26px;font-weight:600}.l{fill:#8b949e;font-size:13px}</style>
 <rect x="0.5" y="0.5" width="839" height="189" rx="10" fill="#0d1117" stroke="#30363d"/>
-<rect x="20" y="18" width="4" height="16" rx="2" fill="#39d353"/>
+<rect x="20" y="18" width="4" height="16" rx="2" fill="#7d8590"/>
 <text x="32" y="31" style="text-anchor:start;fill:#e6edf3;font-size:14px;font-weight:600">Contributions, public and private</text>
 <text x="153" y="70" class="v">11,001</text><text x="153" y="92" class="l">All-time contributions</text><text x="420" y="70" class="v">6,162</text><text x="420" y="92" class="l">Last 12 months</text><text x="687" y="70" class="v">6,152</text><text x="687" y="92" class="l">2026 so far</text><text x="153" y="140" class="v">6 days</text><text x="153" y="162" class="l">Current streak</text><text x="420" y="140" class="v">16 days</text><text x="420" y="162" class="l">Longest streak</text><text x="687" y="140" class="v">244</text><text x="687" y="162" class="l">Busiest day</text>
 </svg>
